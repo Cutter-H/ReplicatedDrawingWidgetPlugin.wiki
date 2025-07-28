@@ -6,16 +6,20 @@ There are several naming conventions in the plugin using "Canvas". This does not
 
 
 ## Classes
-* Replicated Canvas Widget Base (UUserWidget)
+* [Replicated Canvas Widget Base](https://github.com/Cutter-H/ReplicatedDrawingWidgetPlugin/wiki/Replicated-Canvas-Widget-Base) (UUserWidget)
     - This is the main widget of the plugin. You shouldn't have to interact with the other classes in general usage.
-* World Canvas Subsystem (UWorldSubsystem)
+* [World Canvas Subsystem](https://github.com/Cutter-H/ReplicatedDrawingWidgetPlugin/wiki/World-Canvas-Subsystem) (UWorldSubsystem)
     - Used for quick interaction between the widget and the manager. This spawns the manager on the server on world load.</details>
-* Replicated Canvas Manager (AInfo)
+* [Replicated Canvas Manager](https://github.com/Cutter-H/ReplicatedDrawingWidgetPlugin/wiki/Replicated-Canvas-Manager) (AInfo)
     - Holds and receives lines created in the widgets.
-* Canvas Player State Helper (UActorComponent)
+* [Canvas Player State Helper](https://github.com/Cutter-H/ReplicatedDrawingWidgetPlugin/wiki/Canvas-Player-State-Helper) (UActorComponent)
     - This is spawned on all player states on the server. It's lightweight and allows the widget to send data to the server.
 
 ## Enums and Structs
+All structs and enums can be included using:
+
+#include "CanvasHelpers/ReplicatedCanvasData.h"
+
 * PenDataFadeType (Enum)
     - <details><summary>No Fade</summary>No fade will be made.</details>
     - <details><summary>Linear</summary>A consistent fade of 1 to 0 will be made.</details>
@@ -39,9 +43,3 @@ There are several naming conventions in the plugin using "Canvas". This does not
     - <details><summary>StoppingDirection (Vector 2D)</summary>The stopping direction the cursor was going when the line was started.</details>
     - <details><summary>PenData (CanvasPenData)</summary>Pen data that is used for drawing the line.</details>
     - <details><summary></summary></details>
-
-## Notes
-Current known bug: Drawing is based on absolute distance from the top left of the widget. So widgets of different sizes do not line up. After today this is the first priority to fix.
-
-
-I plan on creating future additions to the plugin that involve using brushes, but currently they are not supported. Please don't expect to see many updates outside of weekends.
