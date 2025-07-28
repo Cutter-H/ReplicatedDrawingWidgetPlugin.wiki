@@ -42,4 +42,3 @@ All structs and enums can be included using:
     - <details><summary>StoppingPoint (Vector 2D)</summary>Stopping Point of the line.</details>
     - <details><summary>StoppingDirection (Vector 2D)</summary>The stopping direction the cursor was going when the line was started.</details>
     - <details><summary>PenData (CanvasPenData)</summary>Pen data that is used for drawing the line.</details>
-    - <details><summary></summary></details>
